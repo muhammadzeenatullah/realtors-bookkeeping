@@ -1,0 +1,1922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0"/>
+<title>Muhammad Zeenat Ullah | QuickBooks Bookkeeper for Real Estate Agents</title>
+<meta name="description" content="CA Finalist (ICAP) & QuickBooks Pro Advisor specializing in bookkeeping for US Real Estate Agents. Commission tracking, catch-up books, 1099s, and monthly reconciliation."/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<style>
+:root{
+  --navy:#0d2137; --navy2:#1a3a5c; --navy3:#234e7a;
+  --gold:#c8922a; --gold2:#e6b44a; --gold3:#f5d48a;
+  --bg:#f9f7f4; --bg2:#f0ede8; --white:#ffffff;
+  --text:#1a1a2e; --text2:#4a5568; --text3:#718096;
+  --green:#16a34a; --green2:#dcfce7; --green3:#86efac;
+  --red:#dc2626; --red2:#fee2e2;
+  --border:#e8e4de; --border2:#d4cfc8;
+  --shadow:0 2px 20px rgba(13,33,55,0.07);
+  --shadow2:0 8px 40px rgba(13,33,55,0.13);
+  --shadow3:0 20px 60px rgba(13,33,55,0.18);
+  --r-sm:8px; --r-md:14px; --r-lg:20px; --r-xl:28px;
+  --trans:all 0.25s ease;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-text-size-adjust:100%;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--navy);border-radius:10px}
+
+/* ══════════════════════════════ NAVBAR ══════════════════════════════ */
+.navbar{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  height:68px;padding:0 5%;
+  display:flex;align-items:center;justify-content:space-between;
+  background:rgba(249,247,244,0.92);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  transition:var(--trans);
+}
+.navbar.scrolled{background:rgba(249,247,244,0.98);box-shadow:var(--shadow)}
+.nav-brand{display:flex;align-items:center;gap:10px}
+.nav-logo-box{
+  width:38px;height:38px;border-radius:10px;
+  background:var(--navy);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:0.9rem;color:var(--white);flex-shrink:0;
+}
+.nav-brand-name{font-weight:700;font-size:0.95rem;color:var(--navy)}
+.nav-brand-sub{font-size:0.68rem;color:var(--text3);font-weight:500}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{
+  color:var(--text2);font-size:0.82rem;font-weight:500;
+  padding:7px 12px;border-radius:var(--r-sm);
+  transition:var(--trans);
+}
+.nav-links a:hover{color:var(--navy);background:var(--bg2)}
+.nav-cta{
+  background:var(--navy) !important;color:var(--white) !important;
+  font-weight:700 !important;padding:8px 18px !important;
+}
+@media(hover:hover){.nav-cta:hover{background:var(--navy2) !important;transform:translateY(-1px)}}
+.ham{
+  display:none;flex-direction:column;gap:5px;
+  padding:8px;border-radius:var(--r-sm);border:1px solid var(--border);
+  min-width:40px;min-height:40px;align-items:center;justify-content:center;
+}
+.ham span{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px;transition:var(--trans)}
+.ham.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-menu{
+  display:none;position:fixed;top:68px;left:0;right:0;
+  background:rgba(249,247,244,0.98);border-bottom:1px solid var(--border);
+  padding:16px 5%;flex-direction:column;gap:4px;z-index:999;
+  backdrop-filter:blur(16px);
+}
+.mob-menu.open{display:flex}
+.mob-menu a{
+  color:var(--text2);font-size:0.92rem;padding:11px 14px;
+  border-radius:10px;display:flex;align-items:center;min-height:48px;
+  transition:var(--trans);
+}
+.mob-menu a:hover{color:var(--navy);background:var(--bg2)}
+.mob-cta{background:var(--navy) !important;color:var(--white) !important;font-weight:700 !important;margin-top:8px;justify-content:center}
+@media(max-width:768px){.nav-links{display:none}.ham{display:flex}}
+
+/* ══════════════════════════════ HERO ══════════════════════════════ */
+.hero{
+  min-height:100vh;padding:100px 5% 70px;
+  display:flex;align-items:center;
+  background:linear-gradient(160deg, #f9f7f4 0%, #eef2f8 50%, #f4f1eb 100%);
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;top:-200px;right:-200px;
+  width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,146,42,0.08) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero::after{
+  content:'';position:absolute;bottom:-100px;left:-100px;
+  width:400px;height:400px;border-radius:50%;
+  background:radial-gradient(circle,rgba(13,33,55,0.05) 0%,transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;width:100%;
+  display:grid;grid-template-columns:1fr 480px;
+  gap:60px;align-items:center;position:relative;z-index:1;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--white);border:1px solid var(--border);
+  border-radius:50px;padding:6px 16px;margin-bottom:24px;
+  font-size:0.78rem;font-weight:600;color:var(--text2);
+  box-shadow:var(--shadow);
+}
+.hero-tag-dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.4)}}
+.hero h1{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(2.2rem,4.5vw,3.8rem);
+  line-height:1.12;color:var(--navy);margin-bottom:20px;
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-sub{
+  font-size:1.05rem;color:var(--text2);line-height:1.75;
+  max-width:520px;margin-bottom:32px;
+}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+.btn-navy{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--navy);color:var(--white);
+  padding:14px 28px;border-radius:var(--r-md);
+  font-weight:700;font-size:0.9rem;min-height:50px;
+  transition:var(--trans);
+}
+@media(hover:hover){.btn-navy:hover{background:var(--navy2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(13,33,55,0.25)}}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  background:transparent;color:var(--navy);
+  padding:14px 28px;border-radius:var(--r-md);
+  border:2px solid var(--navy);
+  font-weight:700;font-size:0.9rem;min-height:50px;
+  transition:var(--trans);
+}
+@media(hover:hover){.btn-outline:hover{background:var(--navy);color:var(--white);transform:translateY(-2px)}}
+.hero-trust{display:flex;gap:24px;flex-wrap:wrap}
+.trust-chip{
+  display:flex;align-items:center;gap:7px;
+  font-size:0.78rem;font-weight:600;color:var(--text2);
+}
+.trust-chip i{color:var(--gold);font-size:0.85rem}
+
+.hero-card{
+  background:var(--white);border-radius:var(--r-xl);
+  padding:32px;box-shadow:var(--shadow3);
+  border:1px solid var(--border);position:relative;
+}
+.hero-card-title{
+  font-family:'DM Serif Display',serif;
+  font-size:1.1rem;color:var(--navy);margin-bottom:20px;
+  padding-bottom:16px;border-bottom:2px solid var(--bg2);
+}
+.hero-stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.hero-stat{
+  background:var(--bg);border-radius:var(--r-md);
+  padding:16px;text-align:center;border:1px solid var(--border);
+}
+.hero-stat-num{
+  font-family:'DM Serif Display',serif;
+  font-size:1.6rem;color:var(--navy);font-weight:400;
+}
+.hero-stat-label{font-size:0.72rem;color:var(--text3);font-weight:500;margin-top:2px}
+.hero-profile-row{
+  display:flex;align-items:center;gap:12px;
+  padding:14px;background:var(--bg);border-radius:var(--r-md);
+  border:1px solid var(--border);margin-bottom:14px;
+}
+.hero-profile-img{
+  width:48px;height:48px;border-radius:50%;
+  object-fit:cover;border:2px solid var(--gold);flex-shrink:0;
+}
+.hero-profile-ph{
+  width:48px;height:48px;border-radius:50%;
+  background:var(--navy);display:flex;align-items:center;justify-content:center;
+  color:var(--white);font-size:1.1rem;flex-shrink:0;border:2px solid var(--gold);
+}
+.hero-profile-name{font-size:0.85rem;font-weight:700;color:var(--navy)}
+.hero-profile-role{font-size:0.72rem;color:var(--text3);font-weight:500}
+.hero-creds{display:flex;gap:8px;flex-wrap:wrap}
+.cred-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  padding:5px 12px;border-radius:20px;
+  font-size:0.7rem;font-weight:700;
+}
+.cred-green{background:var(--green2);color:var(--green)}
+.cred-navy{background:rgba(13,33,55,0.08);color:var(--navy)}
+.cred-gold{background:rgba(200,146,42,0.1);color:var(--gold)}
+
+/* ══════════════════════════════ PAIN POINTS ══════════════════════════════ */
+.pain{
+  padding:80px 5%;
+  background:var(--navy);position:relative;overflow:hidden;
+}
+.pain::before{
+  content:'';position:absolute;top:-100px;right:-100px;
+  width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,146,42,0.1) 0%,transparent 70%);
+  pointer-events:none;
+}
+.pain-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1;}
+.pain-tag{
+  display:inline-block;background:rgba(200,146,42,0.15);
+  color:var(--gold2);font-size:0.72rem;font-weight:700;
+  letter-spacing:1.5px;text-transform:uppercase;
+  padding:6px 14px;border-radius:20px;margin-bottom:14px;
+}
+.pain h2{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(1.8rem,3.5vw,2.8rem);color:var(--white);
+  margin-bottom:12px;
+}
+.pain-sub{color:rgba(255,255,255,0.65);font-size:1rem;max-width:520px;margin-bottom:48px}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.pain-card{
+  background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);
+  border-radius:var(--r-lg);padding:28px 24px;
+  position:relative;overflow:hidden;transition:var(--trans);
+}
+@media(hover:hover){.pain-card:hover{background:rgba(255,255,255,0.08);transform:translateY(-4px)}}
+.pain-card-icon{
+  width:52px;height:52px;border-radius:14px;
+  background:rgba(200,146,42,0.15);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;color:var(--gold2);margin-bottom:18px;
+}
+.pain-card h3{font-size:1.05rem;font-weight:700;color:var(--white);margin-bottom:10px;line-height:1.4}
+.pain-card p{font-size:0.875rem;color:rgba(255,255,255,0.6);line-height:1.7}
+.pain-card-solution{
+  margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,0.1);
+  display:flex;align-items:flex-start;gap:8px;
+  font-size:0.8rem;color:var(--green3);font-weight:500;
+}
+
+/* ══════════════════════════════ SECTIONS COMMON ══════════════════════════════ */
+section{padding:80px 5%}
+.sec-inner{max-width:1200px;margin:0 auto}
+.sec-tag{
+  display:inline-block;font-size:0.72rem;font-weight:700;
+  letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--gold);margin-bottom:10px;
+}
+.sec-title{
+  font-family:'DM Serif Display',serif;
+  font-size:clamp(1.8rem,3vw,2.6rem);color:var(--navy);
+  margin-bottom:10px;
+}
+.sec-sub{color:var(--text2);font-size:0.95rem;line-height:1.75;max-width:560px;margin-bottom:44px}
+
+/* ══════════════════════════════ SERVICES ══════════════════════════════ */
+.services-bg{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px}
+.svc-card{
+  background:var(--bg);border:1px solid var(--border);
+  border-radius:var(--r-lg);padding:28px 24px;
+  transition:var(--trans);position:relative;overflow:hidden;
+}
+@media(hover:hover){.svc-card:hover{background:var(--white);box-shadow:var(--shadow2);transform:translateY(-4px);border-color:var(--border2)}}
+.svc-icon-wrap{
+  width:52px;height:52px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.3rem;margin-bottom:18px;
+}
+.ic1{background:#e8f5e9;color:#2e7d32}
+.ic2{background:#fff3e0;color:#e65100}
+.ic3{background:#e3f2fd;color:#1565c0}
+.ic4{background:#f3e5f5;color:#6a1b9a}
+.ic5{background:#fce4ec;color:#c62828}
+.ic6{background:#e0f2f1;color:#00695c}
+.ic7{background:#f9fbe7;color:#558b2f}
+.ic8{background:#e8eaf6;color:#283593}
+.ic9{background:#fbe9e7;color:#bf360c}
+.ic10{background:#e8f5e9;color:#1b5e20}
+.ic11{background:#ede7f6;color:#4527a0}
+.ic12{background:#e0f7fa;color:#006064}
+.svc-card h3{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:8px;line-height:1.35}
+.svc-card p{font-size:0.835rem;color:var(--text2);line-height:1.7;margin-bottom:16px}
+.svc-tags{display:flex;flex-wrap:wrap;gap:6px}
+.svc-tag{
+  font-size:0.7rem;font-weight:600;padding:4px 10px;
+  border-radius:20px;background:var(--white);
+  border:1px solid var(--border2);color:var(--text2);
+}
+
+/* ══════════════════════════════ CALCULATOR ══════════════════════════════ */
+.calc-section{background:var(--bg2)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.calc-box{
+  background:var(--white);border-radius:var(--r-xl);
+  padding:32px;box-shadow:var(--shadow);border:1px solid var(--border);
+}
+.calc-label-row{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-bottom:8px;
+}
+.calc-label{font-size:0.83rem;font-weight:600;color:var(--navy)}
+.calc-val{font-size:0.83rem;font-weight:700;color:var(--gold);font-family:monospace}
+.calc-slider{
+  width:100%;-webkit-appearance:none;appearance:none;
+  height:5px;border-radius:10px;background:var(--border2);outline:none;cursor:pointer;
+}
+.calc-slider::-webkit-slider-thumb{
+  -webkit-appearance:none;width:18px;height:18px;border-radius:50%;
+  background:var(--navy);cursor:pointer;border:2px solid var(--white);
+  box-shadow:0 2px 8px rgba(13,33,55,0.25);
+}
+.calc-slider::-moz-range-thumb{
+  width:18px;height:18px;border-radius:50%;
+  background:var(--navy);border:2px solid var(--white);cursor:pointer;
+}
+.calc-group{margin-bottom:22px}
+.calc-select{
+  width:100%;padding:11px 14px;
+  border:1.5px solid var(--border2);border-radius:var(--r-sm);
+  font-family:inherit;font-size:0.9rem;color:var(--text);
+  background:var(--bg);outline:none;cursor:pointer;
+}
+.calc-select:focus{border-color:var(--navy)}
+
+.results-box{
+  background:var(--white);border-radius:var(--r-xl);
+  padding:32px;box-shadow:var(--shadow);border:1px solid var(--border);
+  position:sticky;top:90px;
+}
+.results-title{
+  font-family:'DM Serif Display',serif;font-size:1.15rem;
+  color:var(--navy);margin-bottom:6px;
+}
+.results-sub{font-size:0.78rem;color:var(--text3);margin-bottom:24px}
+.result-row{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:12px 0;border-bottom:1px solid var(--border);
+}
+.result-row:last-of-type{border-bottom:none}
+.result-label{font-size:0.83rem;color:var(--text2);font-weight:500}
+.result-val{font-size:0.9rem;font-weight:700;color:var(--navy);font-family:monospace}
+.result-val.green{color:var(--green)}
+.result-val.red{color:var(--red)}
+.result-highlight{
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  border-radius:var(--r-md);padding:18px;margin-top:18px;text-align:center;
+}
+.result-highlight-label{font-size:0.75rem;color:rgba(255,255,255,0.65);margin-bottom:4px}
+.result-highlight-val{font-size:1.8rem;font-weight:800;color:var(--white);font-family:monospace}
+.result-highlight-sub{font-size:0.72rem;color:rgba(255,255,255,0.5);margin-top:4px}
+.savings-box{
+  background:var(--green2);border-radius:var(--r-md);
+  padding:14px 16px;margin-top:14px;
+  display:flex;align-items:center;gap:10px;
+}
+.savings-box i{color:var(--green);font-size:1.1rem;flex-shrink:0}
+.savings-text{font-size:0.8rem;color:var(--green);font-weight:600;line-height:1.4}
+.calc-note{
+  font-size:0.68rem;color:var(--text3);margin-top:12px;
+  padding:10px;background:var(--bg);border-radius:var(--r-sm);
+  line-height:1.5;
+}
+
+/* ══════════════════════════════ PROJECTS ══════════════════════════════ */
+.projects-section{background:var(--white)}
+.proj-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
+.pf-btn{
+  padding:8px 18px;border-radius:20px;
+  border:1.5px solid var(--border2);
+  font-size:0.8rem;font-weight:600;color:var(--text2);
+  cursor:pointer;transition:var(--trans);background:var(--bg);
+  min-height:38px;
+}
+.pf-btn.active,.pf-btn:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}
+.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:22px}
+.proj-card{
+  background:var(--bg);border:1px solid var(--border);
+  border-radius:var(--r-lg);overflow:hidden;
+  transition:var(--trans);
+  display:flex;flex-direction:column;
+}
+@media(hover:hover){.proj-card:hover{box-shadow:var(--shadow2);transform:translateY(-5px);border-color:var(--border2)}}
+.proj-top{padding:28px 24px 20px;position:relative;}
+.proj-badge{
+  display:inline-block;font-size:0.68rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:0.5px;
+  padding:4px 10px;border-radius:6px;margin-bottom:14px;
+}
+.badge-setup{background:rgba(21,101,192,0.1);color:#1565c0}
+.badge-books{background:rgba(46,125,50,0.1);color:#2e7d32}
+.badge-tax{background:rgba(198,40,40,0.1);color:#c62828}
+.badge-report{background:rgba(106,27,154,0.1);color:#6a1b9a}
+.badge-payroll{background:rgba(230,81,0,0.1);color:#e65100}
+.proj-top h3{font-size:0.97rem;font-weight:700;color:var(--navy);margin-bottom:6px;line-height:1.35}
+.proj-client{font-size:0.78rem;color:var(--text3);font-weight:500;display:flex;align-items:center;gap:5px}
+.proj-metrics{
+  padding:16px 24px;background:var(--white);
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  border-top:1px solid var(--border);
+}
+.proj-metric{text-align:center}
+.proj-metric-val{font-size:0.95rem;font-weight:800;color:var(--navy)}
+.proj-metric-label{font-size:0.65rem;color:var(--text3);font-weight:500;margin-top:1px}
+.proj-bottom{
+  padding:14px 24px;border-top:1px solid var(--border);
+  display:flex;flex-wrap:wrap;gap:6px;
+}
+.proj-tag{
+  font-size:0.68rem;font-weight:600;padding:3px 9px;
+  border-radius:20px;background:var(--bg);border:1px solid var(--border2);color:var(--text2);
+}
+
+/* ══════════════════════════════ CREDENTIALS ══════════════════════════════ */
+.creds-section{background:var(--bg2)}
+.creds-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.cred-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:var(--r-xl);padding:32px;
+  box-shadow:var(--shadow);
+}
+.cert-display{
+  width:100%;border-radius:var(--r-lg);overflow:hidden;
+  border:2px solid var(--border);background:var(--bg);
+  min-height:220px;display:flex;align-items:center;justify-content:center;
+  margin-bottom:18px;position:relative;
+}
+.cert-img{width:100%;height:auto;display:block}
+.cert-placeholder{
+  display:flex;flex-direction:column;align-items:center;gap:12px;
+  padding:40px;text-align:center;
+}
+.cert-placeholder i{font-size:3rem;color:var(--border2)}
+.cert-placeholder p{font-size:0.8rem;color:var(--text3)}
+.cert-placeholder code{font-size:0.75rem;color:var(--gold);background:rgba(200,146,42,0.08);padding:2px 8px;border-radius:4px}
+.cert-title{font-family:'DM Serif Display',serif;font-size:1.15rem;color:var(--navy);margin-bottom:6px}
+.cert-body{font-size:0.84rem;color:var(--text2);line-height:1.7}
+.cred-list{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.cred-item{
+  display:flex;align-items:center;gap:14px;
+  padding:16px;background:var(--bg);border-radius:var(--r-md);
+  border:1px solid var(--border);
+}
+.cred-item-icon{
+  width:44px;height:44px;border-radius:12px;flex-shrink:0;
+  display:flex;align-items:center;justify-content:center;font-size:1.2rem;
+}
+.cred-item-title{font-size:0.88rem;font-weight:700;color:var(--navy)}
+.cred-item-sub{font-size:0.75rem;color:var(--text3);margin-top:2px}
+
+/* ══════════════════════════════ PROCESS ══════════════════════════════ */
+.process-section{background:var(--white)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
+.process-grid::before{
+  content:'';position:absolute;top:32px;left:calc(12.5%);
+  right:calc(12.5%);height:2px;
+  background:linear-gradient(90deg,var(--navy),var(--gold));
+  z-index:0;
+}
+.proc-card{
+  background:var(--bg);border:1px solid var(--border);
+  border-radius:var(--r-lg);padding:28px 22px;
+  text-align:center;position:relative;z-index:1;
+  transition:var(--trans);
+}
+@media(hover:hover){.proc-card:hover{background:var(--white);box-shadow:var(--shadow2);transform:translateY(-4px)}}
+.proc-num{
+  width:52px;height:52px;border-radius:50%;
+  background:var(--navy);color:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1rem;margin:0 auto 16px;
+  border:3px solid var(--bg2);
+}
+.proc-card h4{font-size:0.93rem;font-weight:700;color:var(--navy);margin-bottom:8px}
+.proc-card p{font-size:0.82rem;color:var(--text2);line-height:1.65}
+
+/* ══════════════════════════════ TESTIMONIALS ══════════════════════════════ */
+.test-section{background:var(--bg2)}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.test-card{
+  background:var(--white);border:1px solid var(--border);
+  border-radius:var(--r-lg);padding:28px;
+  transition:var(--trans);
+}
+@media(hover:hover){.test-card:hover{box-shadow:var(--shadow2);transform:translateY(-3px)}}
+.test-stars{color:var(--gold2);font-size:0.95rem;margin-bottom:14px;letter-spacing:2px}
+.test-quote{font-size:0.87rem;color:var(--text2);line-height:1.75;margin-bottom:20px;font-style:italic}
+.test-author{display:flex;align-items:center;gap:12px}
+.test-avatar{
+  width:42px;height:42px;border-radius:50%;
+  background:var(--navy);display:flex;align-items:center;justify-content:center;
+  color:var(--white);font-weight:700;font-size:0.9rem;flex-shrink:0;
+}
+.test-name{font-size:0.87rem;font-weight:700;color:var(--navy)}
+.test-loc{font-size:0.72rem;color:var(--text3)}
+.verified{font-size:0.68rem;color:var(--green);font-weight:700}
+
+/* ══════════════════════════════ CONTACT ══════════════════════════════ */
+.contact-section{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
+.contact-info h3{
+  font-family:'DM Serif Display',serif;
+  font-size:1.5rem;color:var(--navy);margin-bottom:8px;
+}
+.contact-info-sub{font-size:0.9rem;color:var(--text2);line-height:1.7;margin-bottom:28px}
+.contact-item{display:flex;align-items:flex-start;gap:12px;margin-bottom:18px}
+.contact-icon{
+  width:40px;height:40px;border-radius:10px;flex-shrink:0;
+  background:rgba(13,33,55,0.06);display:flex;align-items:center;justify-content:center;
+  color:var(--navy);font-size:1rem;margin-top:2px;
+}
+.contact-item h4{font-size:0.85rem;font-weight:700;color:var(--navy)}
+.contact-item a,.contact-item p{font-size:0.83rem;color:var(--text2)}
+.contact-socials{display:flex;gap:10px;margin-top:28px}
+.soc-btn{
+  width:40px;height:40px;border-radius:10px;
+  background:var(--bg);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--text2);font-size:0.95rem;transition:var(--trans);
+}
+@media(hover:hover){.soc-btn:hover{background:var(--navy);color:var(--white);border-color:var(--navy)}}
+
+.contact-form{background:var(--bg);border-radius:var(--r-xl);padding:36px;border:1px solid var(--border)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{margin-bottom:18px}
+.form-group label{
+  display:block;font-size:0.8rem;font-weight:600;color:var(--navy);margin-bottom:6px;
+}
+.req{color:var(--red);margin-left:2px}
+.opt{font-size:0.68rem;font-weight:500;color:var(--text3);background:var(--border);padding:1px 7px;border-radius:10px;margin-left:6px}
+.hint{display:block;font-size:0.68rem;color:var(--text3);font-weight:400;margin-top:3px}
+.form-group input,.form-group select,.form-group textarea{
+  width:100%;padding:11px 14px;
+  border:1.5px solid var(--border2);border-radius:var(--r-sm);
+  font-family:inherit;font-size:0.875rem;color:var(--text);
+  background:var(--white);outline:none;transition:var(--trans);
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--navy);background:var(--white)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-submit{
+  width:100%;padding:15px;border-radius:var(--r-md);
+  background:var(--navy);color:var(--white);
+  font-weight:700;font-size:0.95rem;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  transition:var(--trans);border:none;
+}
+@media(hover:hover){.form-submit:hover{background:var(--navy2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(13,33,55,0.25)}}
+.whatsapp-link{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  font-size:0.8rem;color:#25d366;font-weight:600;margin-top:12px;
+}
+.form-privacy{font-size:0.7rem;color:var(--text3);text-align:center;margin-top:10px}
+
+/* ══════════════════════════════ FOOTER ══════════════════════════════ */
+footer{
+  background:var(--navy);color:rgba(255,255,255,0.65);
+  padding:32px 5%;text-align:center;font-size:0.8rem;
+}
+footer span{color:var(--gold2)}
+
+/* ══════════════════════════════ SCROLL REVEAL ══════════════════════════════ */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* ══════════════════════════════ RESPONSIVE ══════════════════════════════ */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:40px}
+  .hero-card{max-width:480px}
+  .calc-grid{grid-template-columns:1fr}
+  .results-box{position:static}
+  .creds-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr 1fr}
+  .process-grid::before{display:none}
+  .test-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .pain-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  .hero{padding:90px 5% 60px;overflow:hidden}
+  section{padding:60px 5%}
+  .pain{padding:60px 5%}
+  .form-row{grid-template-columns:1fr}
+  .test-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:1fr}
+  .hero-stat-grid{grid-template-columns:1fr 1fr}
+  .hero-btns{flex-direction:column}
+  .hero-btns .btn-navy,.hero-btns .btn-outline{width:100%;justify-content:center}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2rem}
+  .sec-title{font-size:1.7rem}
+  .hero-stat-grid{grid-template-columns:1fr 1fr}
+  section{padding:50px 4%}
+  .pain{padding:50px 4%}
+  .navbar{padding:0 4%}
+}
+@media(max-width:360px){
+  .hero h1{font-size:1.7rem}
+  .proj-metrics{grid-template-columns:1fr 1fr}
+}
+
+/* ══════════════════════════════ OPEN CASE STUDY BUTTON ══════════════════════════════ */
+.lb-btn-wrap{padding:12px 20px 18px;border-top:1px solid var(--border);margin-top:auto}
+.lb-open-btn{
+  width:100%;display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:10px 18px;background:var(--navy);color:var(--white);
+  border-radius:var(--r-md);font-size:0.82rem;font-weight:700;
+  transition:var(--trans);min-height:40px;
+}
+.lb-open-btn:hover{background:var(--navy2);transform:translateY(-1px);box-shadow:0 4px 16px rgba(13,33,55,0.18)}
+
+/* ══════════════════════════════ LIGHTBOX MODAL ══════════════════════════════ */
+.lb-overlay{
+  display:none;position:fixed;inset:0;z-index:9000;
+  background:rgba(13,33,55,0.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  align-items:center;justify-content:center;padding:16px;
+}
+.lb-overlay.open{display:flex}
+.lb-modal{
+  background:var(--white);border-radius:var(--r-xl);
+  width:100%;max-width:740px;max-height:92vh;overflow-y:auto;
+  box-shadow:var(--shadow3);position:relative;
+  animation:lbIn .25s ease;
+}
+@keyframes lbIn{from{opacity:0;transform:translateY(14px) scale(0.97)}to{opacity:1;transform:none}}
+.lb-close{
+  position:absolute;top:14px;right:14px;width:32px;height:32px;
+  border-radius:50%;background:var(--bg2);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.85rem;color:var(--text2);cursor:pointer;transition:var(--trans);z-index:10;
+}
+.lb-close:hover{background:var(--navy);color:var(--white)}
+.lb-header{padding:26px 26px 18px;border-bottom:1px solid var(--border)}
+.lb-badge{
+  display:inline-block;font-size:0.67rem;font-weight:700;
+  text-transform:uppercase;letter-spacing:0.5px;
+  padding:4px 10px;border-radius:6px;margin-bottom:10px;
+}
+.lb-title{font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--navy);line-height:1.3;margin-bottom:6px}
+.lb-client{font-size:0.77rem;color:var(--text3);font-weight:500;display:flex;align-items:center;gap:5px}
+.lb-metrics{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:10px;
+  padding:18px 26px;border-bottom:1px solid var(--border);background:var(--bg);
+}
+.lb-metric{text-align:center}
+.lb-metric-val{font-size:1.05rem;font-weight:800;color:var(--navy)}
+.lb-metric-label{font-size:0.64rem;color:var(--text3);font-weight:500;margin-top:2px}
+.lb-stage{padding:22px 26px}
+.lb-stage-title{font-size:0.75rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+.lb-img-wrap{
+  position:relative;background:var(--bg2);border-radius:var(--r-lg);overflow:hidden;
+  min-height:240px;display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--border);margin-bottom:12px;
+}
+.lb-img-wrap img{width:100%;height:auto;display:block;border-radius:var(--r-lg);max-height:400px;object-fit:contain}
+.lb-placeholder{display:flex;flex-direction:column;align-items:center;gap:12px;padding:40px;text-align:center}
+.lb-placeholder i{font-size:2.4rem;color:var(--border2)}
+.lb-placeholder p{font-size:0.82rem;color:var(--text3);line-height:1.65}
+.lb-placeholder code{font-size:0.74rem;color:var(--gold);background:rgba(200,146,42,0.09);padding:2px 8px;border-radius:4px}
+.lb-caption{font-size:0.81rem;color:var(--text2);text-align:center;min-height:18px}
+.lb-nav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px}
+.lb-nav-btn{
+  width:36px;height:36px;border-radius:50%;background:var(--bg);border:1.5px solid var(--border2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:0.85rem;color:var(--navy);cursor:pointer;transition:var(--trans);
+}
+.lb-nav-btn:hover:not(:disabled){background:var(--navy);color:var(--white);border-color:var(--navy)}
+.lb-nav-btn:disabled{opacity:0.3;cursor:not-allowed}
+.lb-counter{font-size:0.78rem;font-weight:600;color:var(--text2);min-width:54px;text-align:center}
+.lb-footer{padding:14px 26px 22px;border-top:1px solid var(--border)}
+.lb-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.lb-cta{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--navy);color:var(--white);padding:12px 24px;
+  border-radius:var(--r-md);font-weight:700;font-size:0.87rem;
+  transition:var(--trans);width:100%;
+}
+.lb-cta:hover{background:var(--navy2);transform:translateY(-1px)}
+@media(max-width:480px){
+  .lb-modal{border-radius:var(--r-lg)}
+  .lb-header{padding:18px 16px 14px}
+  .lb-stage{padding:16px 16px}
+  .lb-footer{padding:12px 16px 18px}
+  .lb-metrics{padding:14px 16px}
+  .lb-title{font-size:1rem}
+  .lb-metrics{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<!-- ══ NAVBAR ══ -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="nav-brand">
+    <div class="nav-logo-box">MZ</div>
+    <div>
+      <div class="nav-brand-name">Muhammad Zeenat Ullah</div>
+      <div class="nav-brand-sub">Real Estate Bookkeeper · QBO Pro Advisor</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#calculator">Calculator</a></li>
+    <li><a href="#work">My Work</a></li>
+    <li><a href="#credentials">Credentials</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Free Quote</a></li>
+  </ul>
+  <button class="ham" id="hamBtn"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mob-menu" id="mobMenu">
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#calculator" onclick="closeMob()">Calculator</a>
+  <a href="#work" onclick="closeMob()">My Work</a>
+  <a href="#credentials" onclick="closeMob()">Credentials</a>
+  <a href="#contact" class="mob-cta" onclick="closeMob()">Get a Free Quote</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag"><div class="hero-tag-dot"></div> Now Accepting New Real Estate Clients</div>
+      <h1>Your Books Should Work<br/>as Hard as You Do —<br/><em>Closing Season Included.</em></h1>
+      <p class="hero-sub">I'm a <strong>QuickBooks Pro Advisor & CA Finalist (ICAP)</strong> who specializes exclusively in bookkeeping for US Real Estate Agents. I know commission splits, 1099 vendors, MLS dues, and quarterly tax stress — because I've built the books for agents just like you.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-navy"><i class="fas fa-paper-plane"></i> Get Free Quote — 2 Hour Response</a>
+        <a href="#calculator" class="btn-outline"><i class="fas fa-calculator"></i> Commission Profit Calculator</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-chip"><i class="fas fa-certificate"></i> QBO Pro Advisor</div>
+        <div class="trust-chip"><i class="fas fa-graduation-cap"></i> CA Finalist (ICAP)</div>
+        <div class="trust-chip"><i class="fas fa-star"></i> 5.0★ Rated</div>
+        <div class="trust-chip"><i class="fas fa-shield-alt"></i> 100% Confidential</div>
+      </div>
+    </div>
+
+    <div class="hero-card reveal">
+      <div class="hero-card-title"><i class="fas fa-house" style="color:var(--gold);margin-right:8px;"></i>Real Estate Bookkeeping Snapshot</div>
+      <div class="hero-stat-grid">
+        <div class="hero-stat">
+          <div class="hero-stat-num" style="color:var(--green);">$2.4M</div>
+          <div class="hero-stat-label">GCI Tracked</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">50+</div>
+          <div class="hero-stat-label">Agents Served</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">99.9%</div>
+          <div class="hero-stat-label">Accuracy Rate</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">5.0★</div>
+          <div class="hero-stat-label">Client Rating</div>
+        </div>
+      </div>
+      <div class="hero-profile-row">
+        <!--
+          Add your photo: save as "profile.jpg" in same folder
+          Then remove the hero-profile-ph div and uncomment img tag
+        -->
+        <!-- <img src="profile.jpg" alt="Muhammad Zeenat Ullah" class="hero-profile-img"/> -->
+        <div class="hero-profile-ph"><i class="fas fa-user"></i></div>
+        <div>
+          <div class="hero-profile-name">Muhammad Zeenat Ullah</div>
+          <div class="hero-profile-role">QuickBooks Pro Advisor · CA Finalist (ICAP)</div>
+        </div>
+      </div>
+      <div class="hero-creds">
+        <span class="cred-pill cred-green"><i class="fas fa-check-circle"></i> QBO Certified</span>
+        <span class="cred-pill cred-navy"><i class="fas fa-graduation-cap"></i> CA Finalist</span>
+        <span class="cred-pill cred-gold"><i class="fas fa-house"></i> Real Estate Specialist</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PAIN POINTS ══ -->
+<section class="pain">
+  <div class="pain-inner">
+    <div class="pain-tag reveal">Sound Familiar?</div>
+    <h2 class="reveal">Real Estate Agents Face Unique<br/>Bookkeeping Challenges</h2>
+    <p class="pain-sub reveal">Your income is commission-based, irregular, and split multiple ways. A general bookkeeper doesn't understand that — I do.</p>
+    <div class="pain-grid">
+      <div class="pain-card reveal d1">
+        <div class="pain-card-icon"><i class="fas fa-question-circle"></i></div>
+        <h3>"I have no idea how much I actually made last year after all my splits and expenses."</h3>
+        <p>Commission income is gross. After broker splits, referral fees, and desk fees — your real net is much lower. Most agents can't answer this without a proper P&L.</p>
+        <div class="pain-card-solution"><i class="fas fa-check-circle"></i> I build you a real P&L that shows your true net income — per deal and annual.</div>
+      </div>
+      <div class="pain-card reveal d2">
+        <div class="pain-card-icon"><i class="fas fa-exclamation-triangle"></i></div>
+        <h3>"My CPA yells at me every April because my books are a mess — or worse, nonexistent."</h3>
+        <p>Scrambling to find receipts, bank statements, and closing docs at tax time costs you money in CPA fees and missed deductions. Messy books = higher tax bills.</p>
+        <div class="pain-card-solution"><i class="fas fa-check-circle"></i> I deliver tax-ready financial reports to your CPA every January — clean and complete.</div>
+      </div>
+      <div class="pain-card reveal d3">
+        <div class="pain-card-icon"><i class="fas fa-calendar-times"></i></div>
+        <h3>"I missed my quarterly tax payment again and got a penalty — I never know what I owe."</h3>
+        <p>Self-employed agents must pay quarterly estimated taxes. Without proper books, you're guessing — and the IRS doesn't forgive late payments.</p>
+        <div class="pain-card-solution"><i class="fas fa-check-circle"></i> I keep your books current every month so your CPA can set your quarterly estimated payments accurately — never a surprise.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services" class="services-bg">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">What I Do</div>
+      <h2 class="sec-title">QuickBooks Bookkeeping Services<br/>Built for Real Estate Agents</h2>
+      <p class="sec-sub">Every service is designed around how real estate agents actually earn money — commission-based, split-heavy, and contractor-reliant.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="svc-card reveal d1">
+        <div class="svc-icon-wrap ic1"><i class="fas fa-gear"></i></div>
+        <h3>QBO Setup & Cleanup</h3>
+        <p>Real estate-specific Chart of Accounts, bank feed connections, opening balance setup, and full error correction — books configured to match how commission-based businesses actually run.</p>
+        <div class="svc-tags"><span class="svc-tag">Chart of Accounts</span><span class="svc-tag">Bank Feeds</span><span class="svc-tag">Error Correction</span></div>
+      </div>
+
+      <div class="svc-card reveal d2">
+        <div class="svc-icon-wrap ic2"><i class="fas fa-clock-rotate-left"></i></div>
+        <h3>Catch-Up Bookkeeping</h3>
+        <p>Rebuilding months or years of unrecorded transactions from bank statements, receipts, and closing docs — bringing your books fully current before ongoing monthly work begins.</p>
+        <div class="svc-tags"><span class="svc-tag">Back Periods</span><span class="svc-tag">Transaction Entry</span><span class="svc-tag">Statement Matching</span></div>
+      </div>
+
+      <div class="svc-card reveal d3">
+        <div class="svc-icon-wrap ic3"><i class="fas fa-chart-line"></i></div>
+        <h3>Commission & Split Tracking</h3>
+        <p>Recording gross commission income, broker splits, referral fees, and co-op payments at the deal level — every transaction coded to the right income account and traceable by property or closing date.</p>
+        <div class="svc-tags"><span class="svc-tag">GCI Recording</span><span class="svc-tag">Broker Splits</span><span class="svc-tag">Referral Fees</span></div>
+      </div>
+
+      <div class="svc-card reveal d1">
+        <div class="svc-icon-wrap ic4"><i class="fas fa-arrow-down"></i></div>
+        <h3>Accounts Receivable (AR)</h3>
+        <p>Recording and tracking pending commission checks, referral fees owed, and any income not yet received — so you always know what is outstanding and when it is expected to clear.</p>
+        <div class="svc-tags"><span class="svc-tag">Pending Commissions</span><span class="svc-tag">Referral Receivables</span><span class="svc-tag">Invoice Tracking</span></div>
+      </div>
+
+      <div class="svc-card reveal d2">
+        <div class="svc-icon-wrap ic5"><i class="fas fa-arrow-up"></i></div>
+        <h3>Accounts Payable (AP)</h3>
+        <p>Entering vendor bills in QBO, tracking due dates, and recording payments for photographers, stagers, marketing platforms, and other vendors — nothing missed, nothing paid twice.</p>
+        <div class="svc-tags"><span class="svc-tag">Vendor Bills</span><span class="svc-tag">Bill Payments</span><span class="svc-tag">Due Date Tracking</span></div>
+      </div>
+
+      <div class="svc-card reveal d3">
+        <div class="svc-icon-wrap ic6"><i class="fas fa-tags"></i></div>
+        <h3>Agent Expense Categorization</h3>
+        <p>Properly coding MLS dues, E&O insurance, marketing spend, staging fees, photography, vehicle, and home office costs — every business expense in the right account, consistently, month after month.</p>
+        <div class="svc-tags"><span class="svc-tag">MLS Dues</span><span class="svc-tag">Marketing Costs</span><span class="svc-tag">Vehicle & Home Office</span></div>
+      </div>
+
+      <div class="svc-card reveal d1">
+        <div class="svc-icon-wrap ic7"><i class="fas fa-pen-to-square"></i></div>
+        <h3>Journal Entry Posting</h3>
+        <p>Manual journal entries for corrections, month-end and year-end adjustments, owner draws and contributions, accruals, and any non-cash transactions that need to hit the books cleanly.</p>
+        <div class="svc-tags"><span class="svc-tag">Adjusting Entries</span><span class="svc-tag">Correcting Entries</span><span class="svc-tag">Owner Draws</span></div>
+      </div>
+
+      <div class="svc-card reveal d2">
+        <div class="svc-icon-wrap ic8"><i class="fas fa-check-double"></i></div>
+        <h3>Monthly Bank Reconciliation</h3>
+        <p>Reconciling all bank accounts, credit cards, and payment platforms against QBO every month — no missing entries, no duplicates, no unexplained differences left open.</p>
+        <div class="svc-tags"><span class="svc-tag">Bank Accounts</span><span class="svc-tag">Credit Cards</span><span class="svc-tag">Payment Platforms</span></div>
+      </div>
+
+      <div class="svc-card reveal d3">
+        <div class="svc-icon-wrap ic9"><i class="fas fa-chart-bar"></i></div>
+        <h3>Financial Reporting</h3>
+        <p>Clean monthly P&L, balance sheet, and cash flow statements pulled from reconciled QBO data — formatted clearly and ready for your CPA, mortgage lender, or your own business review.</p>
+        <div class="svc-tags"><span class="svc-tag">P&L Statement</span><span class="svc-tag">Balance Sheet</span><span class="svc-tag">Cash Flow</span></div>
+      </div>
+
+      <div class="svc-card reveal d1">
+        <div class="svc-icon-wrap ic10"><i class="fas fa-chart-column"></i></div>
+        <h3>Budgeting & Actuals Tracking</h3>
+        <p>Setting up annual budgets in QBO and running monthly budget vs. actual reports — so agents with irregular commission income can track how their real numbers compare to the plan.</p>
+        <div class="svc-tags"><span class="svc-tag">QBO Budgets</span><span class="svc-tag">Budget vs. Actual</span><span class="svc-tag">Variance Analysis</span></div>
+      </div>
+
+      <div class="svc-card reveal d2">
+        <div class="svc-icon-wrap ic11"><i class="fas fa-people-group"></i></div>
+        <h3>Payroll Processing</h3>
+        <p>Running payroll through QBO for agents with administrative staff, salaried buyer's agents, or assistants — pay runs processed accurately and payroll liabilities recorded correctly each cycle.</p>
+        <div class="svc-tags"><span class="svc-tag">QBO Payroll</span><span class="svc-tag">Pay Runs</span><span class="svc-tag">Payroll Liabilities</span></div>
+      </div>
+
+      <div class="svc-card reveal d3">
+        <div class="svc-icon-wrap ic12"><i class="fas fa-file-contract"></i></div>
+        <h3>1099 & Contractor Tracking</h3>
+        <p>Tracking all contractor payments throughout the year, collecting W-9s, and preparing 1099-NEC forms for transaction coordinators, photographers, stagers, and other vendors at year-end.</p>
+        <div class="svc-tags"><span class="svc-tag">1099-NEC Prep</span><span class="svc-tag">Contractor Payments</span><span class="svc-tag">W-9 Collection</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ══ COMMISSION PROFIT CALCULATOR ══ -->
+<section id="calculator" class="calc-section">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">Live Tool</div>
+      <h2 class="sec-title">Commission Profit Calculator</h2>
+      <p class="sec-sub">Estimate your real take-home after broker splits, business expenses, and taxes — so you know exactly where you stand before hiring a bookkeeper.</p>
+    </div>
+    <div class="calc-grid">
+
+      <!-- Inputs -->
+      <div class="calc-box reveal">
+        <h3 style="font-family:'DM Serif Display',serif;font-size:1.05rem;color:var(--navy);margin-bottom:20px;">Your Business Numbers</h3>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label class="calc-label">Annual Gross Commission Income (GCI)</label>
+            <span class="calc-val" id="cv-gci">$120,000</span>
+          </div>
+          <input type="range" class="calc-slider" id="sl-gci" min="20000" max="1000000" step="5000" value="120000" oninput="runCalc()"/>
+          <div style="display:flex;justify-content:space-between;font-size:0.68rem;color:var(--text3);margin-top:4px;"><span>$20k</span><span>$1M</span></div>
+        </div>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label class="calc-label">Broker Split (your share %)</label>
+            <span class="calc-val" id="cv-split">70%</span>
+          </div>
+          <input type="range" class="calc-slider" id="sl-split" min="10" max="100" step="5" value="70" oninput="runCalc()"/>
+          <div style="display:flex;justify-content:space-between;font-size:0.68rem;color:var(--text3);margin-top:4px;"><span>10% (90% to broker)</span><span>100% (solo)</span></div>
+        </div>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label class="calc-label">Monthly Business Expenses</label>
+            <span class="calc-val" id="cv-exp">$1,500</span>
+          </div>
+          <input type="range" class="calc-slider" id="sl-exp" min="200" max="10000" step="100" value="1500" oninput="runCalc()"/>
+          <div style="display:flex;justify-content:space-between;font-size:0.68rem;color:var(--text3);margin-top:4px;"><span>$200/mo</span><span>$10,000/mo</span></div>
+        </div>
+
+        <div class="calc-group">
+          <label class="calc-label" style="display:block;margin-bottom:8px;">Tax Filing Status</label>
+          <select class="calc-select" id="sel-status" onchange="runCalc()">
+            <option value="single">Single / Head of Household</option>
+            <option value="married">Married Filing Jointly</option>
+          </select>
+        </div>
+
+        <div class="calc-group">
+          <div class="calc-label-row">
+            <label class="calc-label">Estimated Annual Referral Fees Paid Out</label>
+            <span class="calc-val" id="cv-ref">$0</span>
+          </div>
+          <input type="range" class="calc-slider" id="sl-ref" min="0" max="30000" step="500" value="0" oninput="runCalc()"/>
+          <div style="display:flex;justify-content:space-between;font-size:0.68rem;color:var(--text3);margin-top:4px;"><span>$0</span><span>$30k</span></div>
+        </div>
+
+        <p class="calc-note"><i class="fas fa-info-circle" style="color:var(--gold);margin-right:4px;"></i>This calculator provides estimates using 2024 IRS tax brackets and standard SE tax rules. Consult a CPA for exact figures. Results update in real-time as you move the sliders.</p>
+      </div>
+
+      <!-- Results -->
+      <div class="results-box reveal">
+        <div class="results-title">Your Commission Profit Breakdown</div>
+        <div class="results-sub">Based on your inputs — updated instantly</div>
+
+        <div class="result-row">
+          <span class="result-label">Gross Commission Income (GCI)</span>
+          <span class="result-val" id="r-gci">$120,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Broker's Share (deducted)</span>
+          <span class="result-val red" id="r-broker">- $36,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Referral Fees Paid Out</span>
+          <span class="result-val red" id="r-ref">- $0</span>
+        </div>
+        <div class="result-row" style="background:var(--bg);border-radius:var(--r-sm);padding:12px;border:1px solid var(--border);">
+          <span class="result-label" style="font-weight:700;color:var(--navy);">Net Commission to You</span>
+          <span class="result-val" id="r-net" style="font-size:1.05rem;">$84,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Annual Business Expenses</span>
+          <span class="result-val red" id="r-exp">- $18,000</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Self-Employment Tax (15.3%)</span>
+          <span class="result-val red" id="r-se">- $10,260</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">SE Tax Deduction (50% of SE)</span>
+          <span class="result-val green" id="r-sed">+ $5,130</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Standard Deduction (2024)</span>
+          <span class="result-val green" id="r-std">+ $14,600</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label">Estimated Federal Income Tax</span>
+          <span class="result-val red" id="r-income-tax">- $6,840</span>
+        </div>
+        <div class="result-row">
+          <span class="result-label"><strong>Estimated Total Tax Bill</strong></span>
+          <span class="result-val red" id="r-total-tax"><strong>$17,100</strong></span>
+        </div>
+
+        <div class="result-highlight">
+          <div class="result-highlight-label">Your Estimated Quarterly Tax Payment</div>
+          <div class="result-highlight-val" id="r-quarterly">$4,275</div>
+          <div class="result-highlight-sub">Pay by: Apr 15 · Jun 15 · Sep 15 · Jan 15</div>
+        </div>
+
+        <div class="result-highlight" style="background:linear-gradient(135deg,#14532d,#16a34a);margin-top:12px;">
+          <div class="result-highlight-label">Estimated Real Take-Home (After All Tax)</div>
+          <div class="result-highlight-val" id="r-takehome">$48,900</div>
+          <div class="result-highlight-sub">Net commission minus all taxes and expenses</div>
+        </div>
+
+        <div class="savings-box">
+          <i class="fas fa-lightbulb"></i>
+          <div class="savings-text" id="r-savings">Proper bookkeeping typically helps real estate agents identify $3,000–$8,000 in missed deductions per year. With clean books, your tax bill could be meaningfully lower.</div>
+        </div>
+
+        <div class="calc-note" style="margin-top:12px;"><i class="fas fa-lock" style="color:var(--gold);margin-right:4px;"></i>Estimates based on 2024 federal tax brackets. Does not include state income tax, which varies by state. SE tax calculated on 92.35% of net earnings per IRS rules.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ MY WORK ══ -->
+<section id="work" class="projects-section">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">My Work</div>
+      <h2 class="sec-title">Real Estate Bookkeeping Projects</h2>
+      <p class="sec-sub">Real work done for real agents — client names and identifying details blurred for confidentiality.</p>
+    </div>
+    <div class="proj-filters reveal">
+      <button class="pf-btn active" onclick="filterProj('all',this)">All Projects</button>
+      <button class="pf-btn" onclick="filterProj('books',this)">Monthly Bookkeeping</button>
+      <button class="pf-btn" onclick="filterProj('setup',this)">QBO Setup</button>
+      <button class="pf-btn" onclick="filterProj('tax',this)">1099 & Contractor</button>
+      <button class="pf-btn" onclick="filterProj('report',this)">Reporting</button>
+      <button class="pf-btn" onclick="filterProj('payroll',this)">Payroll</button>
+    </div>
+    <div class="proj-grid" id="projGrid">
+
+      <div class="proj-card reveal d1" data-cat="setup">
+        <div class="proj-top">
+          <div class="proj-badge badge-setup">QBO Setup</div>
+          <h3>QBO Cleanup & Real Estate Chart of Accounts — Solo Broker</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Solo Broker · Houston, Texas</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">18</div><div class="proj-metric-label">Months Fixed</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$0</div><div class="proj-metric-label">Prior Clean Months</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">3 yrs</div><div class="proj-metric-label">Tax-Ready Reports</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">Chart of Accounts</span><span class="proj-tag">Bank Feeds</span><span class="proj-tag">Error Correction</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d2" data-cat="books">
+        <div class="proj-top">
+          <div class="proj-badge badge-books">Monthly Bookkeeping</div>
+          <h3>Commission Split Tracking System — Real Estate Team of 12</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Real Estate Team · Orlando, Florida</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">12</div><div class="proj-metric-label">Agents Tracked</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">340+</div><div class="proj-metric-label">Transactions/Yr</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$1.8M</div><div class="proj-metric-label">GCI Recorded</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">GCI Recording</span><span class="proj-tag">Broker Splits</span><span class="proj-tag">Referral Fees</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d3" data-cat="books">
+        <div class="proj-top">
+          <div class="proj-badge badge-books">Catch-Up Bookkeeping</div>
+          <h3>2-Year Books Rebuilt from Bank Statements — New Agent</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Solo Agent · San Diego, California</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">24</div><div class="proj-metric-label">Months Rebuilt</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">580+</div><div class="proj-metric-label">Transactions</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$14k</div><div class="proj-metric-label">Missed Deductions Found</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">Back Periods</span><span class="proj-tag">Transaction Entry</span><span class="proj-tag">Statement Matching</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d1" data-cat="tax">
+        <div class="proj-top">
+          <div class="proj-badge badge-tax">1099-NEC Prep</div>
+          <h3>1099-NEC Prep for 28 Contractors — Large Real Estate Team</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Large Brokerage · Dallas, Texas</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">28</div><div class="proj-metric-label">Contractors Filed</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">100%</div><div class="proj-metric-label">W-9 Collected</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">Jan 31</div><div class="proj-metric-label">Filed On Time</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">1099-NEC Prep</span><span class="proj-tag">W-9 Collection</span><span class="proj-tag">Contractor Tracking</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d2" data-cat="books">
+        <div class="proj-top">
+          <div class="proj-badge badge-books">Monthly Bookkeeping</div>
+          <h3>Ongoing Monthly Books — Established Brokerage Office</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Brokerage · Phoenix, Arizona</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">16</div><div class="proj-metric-label">Months Ongoing</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$2.4M</div><div class="proj-metric-label">Annual GCI</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">99.9%</div><div class="proj-metric-label">Accuracy</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">Bank Reconciliation</span><span class="proj-tag">Monthly P&L</span><span class="proj-tag">Expense Coding</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d3" data-cat="setup">
+        <div class="proj-top">
+          <div class="proj-badge badge-setup">QBO Setup</div>
+          <h3>QBO Setup from Scratch — New Real Estate Agent</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> New Agent · Nashville, Tennessee</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">1</div><div class="proj-metric-label">Week Setup</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">45+</div><div class="proj-metric-label">Accounts Built</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">4</div><div class="proj-metric-label">Bank Feeds Live</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">Chart of Accounts</span><span class="proj-tag">Opening Balances</span><span class="proj-tag">Bank Feed Setup</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d1" data-cat="payroll">
+        <div class="proj-top">
+          <div class="proj-badge badge-payroll">Payroll</div>
+          <h3>Payroll Setup & Processing — Real Estate Office Admin & Buyer's Agents</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Real Estate Office · Denver, Colorado</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">4</div><div class="proj-metric-label">Employees</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">Bi-wkly</div><div class="proj-metric-label">Pay Frequency</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">0</div><div class="proj-metric-label">Late Filings</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">QBO Payroll</span><span class="proj-tag">Payroll Liabilities</span><span class="proj-tag">Pay Runs</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d2" data-cat="books">
+        <div class="proj-top">
+          <div class="proj-badge badge-books">Expense Categorization</div>
+          <h3>$280K in Agent Expenses Sorted & Coded for CPA</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Top Producer · Miami, Florida</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">$280K</div><div class="proj-metric-label">Expenses Sorted</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$18K</div><div class="proj-metric-label">Missed Deductions</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">1 yr</div><div class="proj-metric-label">Period Covered</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">MLS Dues</span><span class="proj-tag">Marketing</span><span class="proj-tag">Vehicle & Home Office</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d3" data-cat="books">
+        <div class="proj-top">
+          <div class="proj-badge badge-books">Bank Reconciliation</div>
+          <h3>6-Month Bank Reconciliation Cleanup — Agent Commission & Credit Card Accounts</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Solo Agent · Charlotte, North Carolina</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">6</div><div class="proj-metric-label">Months Cleared</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">3</div><div class="proj-metric-label">Accounts Fixed</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$4.2K</div><div class="proj-metric-label">Errors Found</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">Bank Accounts</span><span class="proj-tag">Credit Cards</span><span class="proj-tag">Payment Platforms</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d1" data-cat="report">
+        <div class="proj-top">
+          <div class="proj-badge badge-report">Financial Reporting</div>
+          <h3>Year-End Agent Financial Package Delivered to CPA — Commission Income Tax Ready</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Solo Agent · Seattle, Washington</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">3</div><div class="proj-metric-label">Reports Delivered</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">Jan 10</div><div class="proj-metric-label">Delivered By</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">$9K</div><div class="proj-metric-label">CPA Fees Saved</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">P&L Statement</span><span class="proj-tag">Balance Sheet</span><span class="proj-tag">Cash Flow</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d2" data-cat="books">
+        <div class="proj-top">
+          <div class="proj-badge badge-books">AR/AP Tracking</div>
+          <h3>Accounts Receivable & Payable System — Commission Advance Team</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Real Estate Team · Atlanta, Georgia</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">$420K</div><div class="proj-metric-label">AR Tracked</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">0</div><div class="proj-metric-label">Missed Payments</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">8</div><div class="proj-metric-label">Agents Covered</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">Pending Commissions</span><span class="proj-tag">Vendor Bills</span><span class="proj-tag">Invoice Tracking</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal d3" data-cat="report">
+        <div class="proj-top">
+          <div class="proj-badge badge-report">Budgeting & Reporting</div>
+          <h3>Annual GCI Budget & Monthly Variance Reports — Top-Producing Agent</h3>
+          <div class="proj-client"><i class="fas fa-map-marker-alt"></i> Top Producer · Las Vegas, Nevada</div>
+        </div>
+        <div class="proj-metrics">
+          <div class="proj-metric"><div class="proj-metric-val">$340K</div><div class="proj-metric-label">Annual Budget</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">12</div><div class="proj-metric-label">Monthly Reports</div></div>
+          <div class="proj-metric"><div class="proj-metric-val">94%</div><div class="proj-metric-label">Budget Accuracy</div></div>
+        </div>
+        <div class="proj-bottom">
+          <span class="proj-tag">QBO Budgets</span><span class="proj-tag">Budget vs. Actual</span><span class="proj-tag">Variance Analysis</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ══ CREDENTIALS ══ -->
+<section id="credentials" class="creds-section">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">Credentials</div>
+      <h2 class="sec-title">Qualified to Handle Real Estate Books</h2>
+      <p class="sec-sub">Professional certifications and niche experience that give real estate agents confidence they're working with a serious, trained bookkeeper — not a generalist with a spreadsheet.</p>
+    </div>
+    <div class="creds-grid">
+      <div class="cred-card reveal">
+        <div class="cert-display">
+          <!--
+            HOW TO ADD YOUR QBO CERTIFICATE:
+            1. Save your certificate image as "qbo-certificate.jpg"
+            2. Put it in same folder as this HTML file
+            3. Upload both to GitHub
+            4. The certificate will appear automatically
+          -->
+          <img src="qbo-certificate.jpg" alt="QuickBooks ProAdvisor Certificate"
+               class="cert-img"
+               onerror="this.parentElement.innerHTML='<div class=\'cert-placeholder\'><i class=\'fas fa-award\'></i><p>Your QuickBooks Certificate<br/>Save as:<br/><code>qbo-certificate.jpg</code></p></div>'"/>
+        </div>
+        <div class="cert-title"><i class="fas fa-certificate" style="color:#2CA01C;margin-right:8px;"></i>QuickBooks Online ProAdvisor</div>
+        <div class="cert-body">Certified by Intuit as a QuickBooks Online ProAdvisor — with applied expertise in QBO setup, reconciliation, payroll, and reporting configured specifically for commission-based real estate agents, teams, and brokerages.</div>
+      </div>
+
+      <div class="cred-card reveal">
+        <h3 style="font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--navy);margin-bottom:20px;">Professional Background</h3>
+        <div class="cred-list">
+          <div class="cred-item">
+            <div class="cred-item-icon" style="background:rgba(21,101,192,0.1);color:#1565c0;"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <div class="cred-item-title">CA Finalist — ICAP</div>
+              <div class="cred-item-sub">Institute of Chartered Accountants of Pakistan. Passed rigorous professional accounting exams in Financial Reporting, Audit, Taxation, and Business Finance.</div>
+            </div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-item-icon" style="background:#e8f5e9;color:#2e7d32;"><i class="fas fa-building-columns" style="font-size:1rem;"></i></div>
+            <div>
+              <div class="cred-item-title">QuickBooks Online ProAdvisor</div>
+              <div class="cred-item-sub">Intuit-certified for QBO setup, payroll, reconciliation, and financial reporting. Trained to handle real estate-specific bookkeeping workflows.</div>
+            </div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-item-icon" style="background:rgba(200,146,42,0.1);color:var(--gold);"><i class="fas fa-house"></i></div>
+            <div>
+              <div class="cred-item-title">Real Estate Bookkeeping Specialist</div>
+              <div class="cred-item-sub">Specialized experience with commission income, broker splits, 1099 contractors, MLS expenses, and real estate team payroll structures.</div>
+            </div>
+          </div>
+          <div class="cred-item">
+            <div class="cred-item-icon" style="background:rgba(220,38,38,0.08);color:var(--red);"><i class="fas fa-globe-americas"></i></div>
+            <div>
+              <div class="cred-item-title">US-Focused Bookkeeping</div>
+              <div class="cred-item-sub">Exclusively serving US clients — familiar with IRS bookkeeping requirements, 1099-NEC reporting rules, and the financial records your CPA needs to handle your quarterly estimated payments.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section class="process-section">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">How It Works</div>
+      <h2 class="sec-title">Simple 4-Step Onboarding</h2>
+      <p class="sec-sub">Getting your books in order is easier than your last closing. Here's how we get started.</p>
+    </div>
+    <div class="process-grid">
+      <div class="proc-card reveal d1">
+        <div class="proc-num">01</div>
+        <h4>Free Discovery Call</h4>
+        <p>Tell me about your business — how many deals per year, what's messy, what your CPA needs. I'll tell you exactly what it will take to fix and maintain your books.</p>
+      </div>
+      <div class="proc-card reveal d2">
+        <div class="proc-num">02</div>
+        <h4>Access & Assessment</h4>
+        <p>You add me to your QBO account as an Accountant User. I assess your current books, find any issues, and confirm scope and timeline before any work starts.</p>
+      </div>
+      <div class="proc-card reveal d3">
+        <div class="proc-num">03</div>
+        <h4>Cleanup & Setup</h4>
+        <p>I fix what's broken, categorize every commission and expense correctly, reconcile open accounts, and build a real estate Chart of Accounts designed to track income by deal and every agent expense accurately.</p>
+      </div>
+      <div class="proc-card reveal d4">
+        <div class="proc-num">04</div>
+        <h4>Monthly & Reporting</h4>
+        <p>Ongoing monthly bookkeeping, commission reconciliation, and financial reports delivered every month — so you know your real net after splits and expenses, and your CPA gets clean, tax-ready books every January.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ══ -->
+<section class="test-section">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">Client Reviews</div>
+      <h2 class="sec-title">What Real Estate Agents Say</h2>
+      <p class="sec-sub">Feedback from agents across the US who finally have books they understand.</p>
+    </div>
+    <div class="test-grid">
+      <div class="test-card reveal d1">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">"I've been using Zeenat for 14 months and my CPA has never been happier. He actually sent me a note saying the books were cleaner than anything he'd received from an agent. I saved over $3,000 in CPA fees alone."</p>
+        <div class="test-author">
+          <div class="test-avatar">PW</div>
+          <div>
+            <div class="test-name">Patricia W. <span class="verified">✔ Verified</span></div>
+            <div class="test-loc">REALTOR® — Houston, Texas · 38 closings/yr</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal d2">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">"He rebuilt two years of my books from scratch. I had no idea how much I was actually netting after splits and expenses. Turns out I was missing almost $14,000 in deductions. Best money I've ever spent on my business."</p>
+        <div class="test-author">
+          <div class="test-avatar">RD</div>
+          <div>
+            <div class="test-name">Robert D. <span class="verified">✔ Verified</span></div>
+            <div class="test-loc">Real Estate Agent — San Diego, California</div>
+          </div>
+        </div>
+      </div>
+      <div class="test-card reveal d3">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">"I run a team of 8 agents and tracking commissions and splits was a nightmare. Zeenat built us a system in QBO that tracks every deal by agent, by split, by vendor. We can pull any report we need in seconds."</p>
+        <div class="test-author">
+          <div class="test-avatar">KM</div>
+          <div>
+            <div class="test-name">Karen M. <span class="verified">✔ Verified</span></div>
+            <div class="test-loc">Team Leader — Orlando, Florida · 8-agent team</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="contact-section">
+  <div class="sec-inner">
+    <div class="reveal">
+      <div class="sec-tag">Get in Touch</div>
+      <h2 class="sec-title">Let's Clean Up Your Commission Books</h2>
+      <p class="sec-sub">Every agent's situation is different. Tell me what's going on and I'll send you a <strong>free custom quote within 2 hours</strong> — no commitment required.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:0;margin-top:1.2rem;margin-bottom:2.5rem;border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;">
+        <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;font-size:0.82rem;font-weight:500;color:var(--text2);flex:1;min-width:180px;border-right:1px solid var(--border);"><i class="fas fa-bolt" style="color:var(--gold);"></i> Free quote in 2 hours</div>
+        <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;font-size:0.82rem;font-weight:500;color:var(--text2);flex:1;min-width:180px;border-right:1px solid var(--border);"><i class="fas fa-shield-alt" style="color:var(--gold);"></i> 100% confidential</div>
+        <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;font-size:0.82rem;font-weight:500;color:var(--text2);flex:1;min-width:180px;border-right:1px solid var(--border);"><i class="fas fa-redo" style="color:var(--gold);"></i> Free revisions</div>
+        <div style="display:flex;align-items:center;gap:8px;padding:10px 20px;font-size:0.82rem;font-weight:500;color:var(--text2);flex:1;min-width:180px;"><i class="fas fa-star" style="color:var(--gold);"></i> 5.0★ rated</div>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Muhammad Zeenat Ullah</h3>
+        <p class="contact-info-sub">QuickBooks Pro Advisor & CA Finalist (ICAP)<br/>Bookkeeper for Real Estate Agents — US Clients Only</p>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <!-- UPDATE: Replace with your real email -->
+            <a href="mailto:zeenatullah.bookkeeper@gmail.com">zeenatullah.bookkeeper@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <!-- UPDATE: Replace with your real number -->
+            <a href="https://wa.me/+447577845321" target="_blank">+447577845321</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div><h4>Response Time</h4><p>Within 2 hours — Mon to Sat</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-globe-americas"></i></div>
+          <div><h4>Serving</h4><p>United States — All 50 States</p></div>
+        </div>
+        <div class="contact-socials">
+          <!-- UPDATE: Replace # with your real URLs -->
+          <a href="https://www.linkedin.com/in/muhammadzeenatullah/" class="soc-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/mzeenatullah?igsh=MW5mMnJ1aDBtcXdrMg==" class="soc-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/share/1FsaGe2FeX/" class="soc-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.tiktok.com/@muhammadzeenatullah?_r=1&_t=ZT-97Tb4Er0c9t" class="soc-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" onsubmit="submitForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name <span class="req">*</span></label>
+            <input type="text" id="f-name" placeholder="Sarah Johnson" required/>
+          </div>
+          <div class="form-group">
+            <label>Email Address <span class="req">*</span></label>
+            <input type="email" id="f-email" placeholder="sarah@realty.com" required/>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Brokerage / Company <span class="opt">Optional</span></label>
+            <input type="text" id="f-company" placeholder="Keller Williams, Compass, etc."/>
+          </div>
+          <div class="form-group">
+            <label>Approximate Annual GCI <span class="opt">Optional</span></label>
+            <select id="f-gci">
+              <option value="">Not sure / prefer not to say</option>
+              <option value="under50k">Under $50,000</option>
+              <option value="50-150k">$50,000 – $150,000</option>
+              <option value="150-300k">$150,000 – $300,000</option>
+              <option value="300-500k">$300,000 – $500,000</option>
+              <option value="500k+">$500,000+</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Service Needed <span class="req">*</span></label>
+          <select id="f-service" required>
+            <option value="">Select a service</option>
+            <option value="qbo-setup">QBO Setup & Cleanup</option>
+            <option value="catchup">Catch-Up Bookkeeping</option>
+            <option value="commission">Commission & Split Tracking</option>
+            <option value="monthly">Monthly Bookkeeping</option>
+            <option value="reconciliation">Bank Reconciliation</option>
+            <option value="1099">1099 & Contractor Tracking</option>
+            <option value="payroll">Payroll Processing</option>
+            <option value="reporting">Financial Reporting</option>
+            <option value="budget">Budgeting & Actuals</option>
+            <option value="other">Other / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Me About Your Situation <span class="req">*</span></label>
+          <textarea id="f-message" placeholder="How many deals did you close last year? Are your commission splits and broker fees tracked in QBO? How far behind are your books? Has your CPA flagged any issues?" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>Share a File <span class="opt">Optional</span>
+            <span class="hint">Upload to Google Drive, Dropbox, or OneDrive and paste the link here — we'll keep it confidential</span>
+          </label>
+          <input type="url" id="f-file" placeholder="https://drive.google.com/your-file-link"/>
+        </div>
+        <button type="submit" class="form-submit">
+          <i class="fas fa-paper-plane"></i> Send Message — Get Free Quote
+        </button>
+        <div style="text-align:center;margin-top:12px;">
+          <span style="font-size:0.78rem;color:var(--text3);">Prefer instant chat? </span>
+          <!-- UPDATE: Replace with your real WhatsApp number -->
+          <a href="https://wa.me/+447577845321" target="_blank" class="whatsapp-link" style="display:inline-flex;">
+            <i class="fab fa-whatsapp"></i> Message on WhatsApp
+          </a>
+        </div>
+        <p class="form-privacy"><i class="fas fa-lock" style="margin-right:4px;color:var(--gold);"></i>Your information is 100% confidential and never shared.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <p>© 2026 <span>Muhammad Zeenat Ullah</span> &nbsp;·&nbsp; QuickBooks Bookkeeping for Real Estate Agents &nbsp;·&nbsp; US Clients Welcome &nbsp;·&nbsp; All Rights Reserved</p>
+</footer>
+
+<!-- ══ LIGHTBOX / CASE STUDY MODAL ══ -->
+<div class="lb-overlay" id="lbOverlay" onclick="lbClickOverlay(event)">
+  <div class="lb-modal" id="lbModal">
+    <button class="lb-close" onclick="lbClose()" aria-label="Close"><i class="fas fa-times"></i></button>
+    <div class="lb-header">
+      <div class="lb-badge" id="lbBadge"></div>
+      <h3 class="lb-title" id="lbTitle"></h3>
+      <div class="lb-client"><i class="fas fa-map-marker-alt"></i>&nbsp;<span id="lbClientText"></span></div>
+    </div>
+    <div class="lb-metrics" id="lbMetrics"></div>
+    <div class="lb-stage">
+      <div class="lb-stage-title">Project Walkthrough</div>
+      <div class="lb-img-wrap" id="lbImgWrap"></div>
+      <div class="lb-caption" id="lbCaption"></div>
+      <div class="lb-nav" id="lbNav" style="display:none">
+        <button class="lb-nav-btn" id="lbPrev" onclick="lbNav(-1)"><i class="fas fa-chevron-left"></i></button>
+        <span class="lb-counter" id="lbCounter"></span>
+        <button class="lb-nav-btn" id="lbNext" onclick="lbNav(1)"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <div class="lb-footer">
+      <div class="lb-tags" id="lbTags"></div>
+      <a href="#contact" class="lb-cta" onclick="lbClose()"><i class="fas fa-paper-plane"></i>&nbsp;Work With Me on a Project Like This</a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── NAVBAR ──
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', scrollY > 40));
+
+// ── HAMBURGER ──
+const hamBtn = document.getElementById('hamBtn');
+const mobMenu = document.getElementById('mobMenu');
+hamBtn.addEventListener('click', () => {
+  hamBtn.classList.toggle('open');
+  mobMenu.classList.toggle('open');
+});
+function closeMob() { hamBtn.classList.remove('open'); mobMenu.classList.remove('open'); }
+document.addEventListener('click', e => {
+  if (!hamBtn.contains(e.target) && !mobMenu.contains(e.target)) closeMob();
+});
+
+// ── SCROLL REVEAL ──
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+// ── PROJECT FILTER ──
+function filterProj(cat, btn) {
+  document.querySelectorAll('.pf-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.proj-card').forEach(c => {
+    c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'block' : 'none';
+  });
+}
+
+// ── COMMISSION PROFIT CALCULATOR ──
+function fmt(n) {
+  if (n < 0) return '-$' + Math.abs(Math.round(n)).toLocaleString();
+  return '$' + Math.round(n).toLocaleString();
+}
+
+function runCalc() {
+  const gci    = +document.getElementById('sl-gci').value;
+  const split  = +document.getElementById('sl-split').value;
+  const expMo  = +document.getElementById('sl-exp').value;
+  const ref    = +document.getElementById('sl-ref').value;
+  const status = document.getElementById('sel-status').value;
+
+  // Update slider labels
+  document.getElementById('cv-gci').textContent   = gci >= 1000000 ? '$1M' : gci >= 1000 ? '$' + (gci/1000).toFixed(0) + 'k' : '$' + gci;
+  document.getElementById('cv-split').textContent = split + '%';
+  document.getElementById('cv-exp').textContent   = '$' + expMo.toLocaleString();
+  document.getElementById('cv-ref').textContent   = ref === 0 ? '$0' : '$' + (ref/1000).toFixed(1) + 'k';
+
+  // Core calculations
+  const brokerShare  = gci * (1 - split / 100);
+  const netComm      = gci - brokerShare - ref;
+  const annualExp    = expMo * 12;
+  const seTaxBase    = Math.max(netComm, 0) * 0.9235;
+  const seTax        = seTaxBase * 0.153;
+  const seTaxDed     = seTax * 0.5;
+  const stdDed       = status === 'married' ? 29200 : 14600;
+  const taxableInc   = Math.max(netComm - annualExp - seTaxDed - stdDed, 0);
+
+  // 2024 Federal income tax brackets
+  let incomeTax = 0;
+  if (status === 'single') {
+    if (taxableInc > 609350) incomeTax = (taxableInc - 609350) * 0.37 + 174238.25;
+    else if (taxableInc > 243725) incomeTax = (taxableInc - 243725) * 0.35 + 55374.25;
+    else if (taxableInc > 191950) incomeTax = (taxableInc - 191950) * 0.32 + 38787;
+    else if (taxableInc > 100525) incomeTax = (taxableInc - 100525) * 0.24 + 17168.50;
+    else if (taxableInc > 47150) incomeTax = (taxableInc - 47150) * 0.22 + 5426.00;
+    else if (taxableInc > 11600) incomeTax = (taxableInc - 11600) * 0.12 + 1160.00;
+    else incomeTax = taxableInc * 0.10;
+  } else {
+    if (taxableInc > 731200) incomeTax = (taxableInc - 731200) * 0.37 + 209339;
+    else if (taxableInc > 487450) incomeTax = (taxableInc - 487450) * 0.35 + 84452;
+    else if (taxableInc > 383900) incomeTax = (taxableInc - 383900) * 0.32 + 51218;
+    else if (taxableInc > 201050) incomeTax = (taxableInc - 201050) * 0.24 + 37592;
+    else if (taxableInc > 94300) incomeTax = (taxableInc - 94300) * 0.22 + 10294;
+    else if (taxableInc > 23200) incomeTax = (taxableInc - 23200) * 0.12 + 2320;
+    else incomeTax = taxableInc * 0.10;
+  }
+
+  const totalTax     = seTax + incomeTax;
+  const quarterly    = totalTax / 4;
+  const takehome     = netComm - annualExp - totalTax;
+
+  // Savings estimate (typically 12-18% of net in missed deductions × tax rate)
+  const missedDed    = netComm * 0.12;
+  const taxRateEst   = netComm > 0 ? (totalTax / netComm) * 100 : 0;
+  const savingsEst   = missedDed * (taxRateEst / 100 + 0.153);
+
+  // Update results
+  document.getElementById('r-gci').textContent         = fmt(gci);
+  document.getElementById('r-broker').textContent      = '- ' + fmt(brokerShare);
+  document.getElementById('r-ref').textContent         = ref > 0 ? '- ' + fmt(ref) : '$0';
+  document.getElementById('r-net').textContent         = fmt(netComm);
+  document.getElementById('r-exp').textContent         = '- ' + fmt(annualExp);
+  document.getElementById('r-se').textContent          = '- ' + fmt(seTax);
+  document.getElementById('r-sed').textContent         = '+ ' + fmt(seTaxDed);
+  document.getElementById('r-std').textContent         = '+ ' + fmt(stdDed);
+  document.getElementById('r-income-tax').textContent  = '- ' + fmt(incomeTax);
+  document.getElementById('r-total-tax').innerHTML     = '<strong>- ' + fmt(totalTax) + '</strong>';
+  document.getElementById('r-quarterly').textContent   = fmt(quarterly);
+  document.getElementById('r-takehome').textContent    = fmt(Math.max(takehome, 0));
+
+  const savings = Math.round(savingsEst / 500) * 500;
+  document.getElementById('r-savings').textContent =
+    `With proper bookkeeping, real estate agents at your income level typically identify $${savings.toLocaleString()}–$${(savings * 1.4).toLocaleString()} in missed deductions per year — reducing your total tax bill meaningfully.`;
+}
+
+// Run on load
+runCalc();
+
+// ── CONTACT FORM ──
+function submitForm(e) {
+  e.preventDefault();
+  const name    = document.getElementById('f-name').value.trim();
+  const email   = document.getElementById('f-email').value.trim();
+  const company = document.getElementById('f-company').value.trim();
+  const gci     = document.getElementById('f-gci').value;
+  const service = document.getElementById('f-service').value;
+  const message = document.getElementById('f-message').value.trim();
+  const file    = document.getElementById('f-file').value.trim();
+
+  if (!name || !email || !service || !message) {
+    alert('Please fill in all required fields.'); return;
+  }
+
+  const gciLabels = {
+    'under50k':'Under $50,000','50-150k':'$50,000 – $150,000',
+    '150-300k':'$150,000 – $300,000','300-500k':'$300,000 – $500,000','500k+':'$500,000+'
+  };
+  const svcLabels = {
+    'qbo-setup':'QBO Setup & Cleanup','catchup':'Catch-Up Bookkeeping',
+    'commission':'Commission & Split Tracking','monthly':'Monthly Bookkeeping',
+    'reconciliation':'Bank Reconciliation','1099':'1099 & Contractor Tracking',
+    'payroll':'Payroll Processing','reporting':'Financial Reporting',
+    'budget':'Budgeting & Actuals','other':'Other / Not Sure'
+  };
+
+  const subject = `New Bookkeeping Inquiry — ${svcLabels[service]||service} | ${name}`;
+  const body = [
+    '═══════════════════════════════════════',
+    '  NEW BOOKKEEPING INQUIRY',
+    '  Muhammad Zeenat Ullah — QBO Portfolio',
+    '═══════════════════════════════════════',
+    '',
+    'CLIENT DETAILS',
+    '───────────────────────────────────────',
+    `Name:        ${name}`,
+    `Email:       ${email}`,
+    `Brokerage:   ${company || 'Not provided'}`,
+    `Annual GCI:  ${gci ? (gciLabels[gci]||gci) : 'Not specified'}`,
+    '',
+    'PROJECT DETAILS',
+    '───────────────────────────────────────',
+    `Service:     ${svcLabels[service]||service}`,
+    `File Link:   ${file || 'No file shared'}`,
+    '',
+    'THEIR SITUATION',
+    '───────────────────────────────────────',
+    message,
+    '',
+    '───────────────────────────────────────',
+    'Sent from QuickBooks Portfolio — zeenatullah.bookkeeper',
+    '═══════════════════════════════════════'
+  ].join('\n');
+
+  // UPDATE: Replace with your real email
+  window.location.href = `mailto:zeenatullah.bookkeeper@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+  const btn = e.target.querySelector('.form-submit');
+  btn.innerHTML = '<i class="fas fa-check"></i> Email Draft Opened — Click Send!';
+  btn.style.background = 'var(--green)';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message — Get Free Quote';
+    btn.style.background = '';
+    btn.disabled = false;
+    e.target.reset();
+  }, 4000);
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   LIGHTBOX — CASE STUDY DATA
+   ──────────────────────────────────────────────────────────────────────
+   HOW TO ADD YOUR SCREENSHOTS:
+   1. Create a folder called "screenshots" next to this HTML file in GitHub
+   2. Upload your QBO screenshots there (e.g. proj1-step1.jpg)
+   3. For each project below, fill in the images array like this:
+      images: [
+        { src:'screenshots/proj1-step1.jpg', caption:'Step 1 — Chart of Accounts before cleanup' },
+        { src:'screenshots/proj1-step2.jpg', caption:'Step 2 — Organized accounts after cleanup' },
+      ]
+   4. Save and push to GitHub — screenshots appear instantly in the modal
+══════════════════════════════════════════════════════════════════════ */
+const lbProjects = [
+  {
+    badge:'QBO Setup', badgeClass:'badge-setup',
+    title:'QBO Cleanup & Real Estate Chart of Accounts — Solo Broker',
+    client:'Solo Broker · Houston, Texas',
+    metrics:[{v:'18',l:'Months Fixed'},{v:'$0',l:'Prior Clean Months'},{v:'3 yrs',l:'Tax-Ready Reports'}],
+    tags:['Chart of Accounts','Bank Feeds','Error Correction'],
+    images:[]
+    // ADD SCREENSHOTS ABOVE ↑
+  },
+  {
+    badge:'Monthly Bookkeeping', badgeClass:'badge-books',
+    title:'Commission Split Tracking System — Real Estate Team of 12',
+    client:'Real Estate Team · Orlando, Florida',
+    metrics:[{v:'12',l:'Agents Tracked'},{v:'340+',l:'Transactions/Yr'},{v:'$1.8M',l:'GCI Recorded'}],
+    tags:['GCI Recording','Broker Splits','Referral Fees'],
+    images:[]
+  },
+  {
+    badge:'Catch-Up Bookkeeping', badgeClass:'badge-books',
+    title:'2-Year Books Rebuilt from Bank Statements — New Agent',
+    client:'Solo Agent · San Diego, California',
+    metrics:[{v:'24',l:'Months Rebuilt'},{v:'580+',l:'Transactions'},{v:'$14k',l:'Missed Deductions Found'}],
+    tags:['Back Periods','Transaction Entry','Statement Matching'],
+    images:[]
+  },
+  {
+    badge:'1099-NEC Prep', badgeClass:'badge-tax',
+    title:'1099-NEC Prep for 28 Contractors — Large Real Estate Team',
+    client:'Large Brokerage · Dallas, Texas',
+    metrics:[{v:'28',l:'Contractors Filed'},{v:'100%',l:'W-9 Collected'},{v:'Jan 31',l:'Filed On Time'}],
+    tags:['1099-NEC Prep','W-9 Collection','Contractor Tracking'],
+    images:[]
+  },
+  {
+    badge:'Monthly Bookkeeping', badgeClass:'badge-books',
+    title:'Ongoing Monthly Books — Established Brokerage Office',
+    client:'Brokerage · Phoenix, Arizona',
+    metrics:[{v:'16',l:'Months Ongoing'},{v:'$2.4M',l:'Annual GCI'},{v:'99.9%',l:'Accuracy'}],
+    tags:['Bank Reconciliation','Monthly P&L','Expense Coding'],
+    images:[]
+  },
+  {
+    badge:'QBO Setup', badgeClass:'badge-setup',
+    title:'QBO Setup from Scratch — New Real Estate Agent',
+    client:'New Agent · Nashville, Tennessee',
+    metrics:[{v:'1',l:'Week Setup'},{v:'45+',l:'Accounts Built'},{v:'4',l:'Bank Feeds Live'}],
+    tags:['Chart of Accounts','Opening Balances','Bank Feed Setup'],
+    images:[]
+  },
+  {
+    badge:'Payroll', badgeClass:'badge-payroll',
+    title:'Payroll Setup & Processing — Real Estate Office Admin & Buyer\'s Agents',
+    client:'Real Estate Office · Denver, Colorado',
+    metrics:[{v:'4',l:'Employees'},{v:'Bi-wkly',l:'Pay Frequency'},{v:'0',l:'Late Filings'}],
+    tags:['QBO Payroll','Payroll Liabilities','Pay Runs'],
+    images:[]
+  },
+  {
+    badge:'Expense Categorization', badgeClass:'badge-books',
+    title:'$280K in Agent Expenses Sorted & Coded for CPA',
+    client:'Top Producer · Miami, Florida',
+    metrics:[{v:'$280K',l:'Expenses Sorted'},{v:'$18K',l:'Missed Deductions'},{v:'1 yr',l:'Period Covered'}],
+    tags:['MLS Dues','Marketing','Vehicle & Home Office'],
+    images:[]
+  },
+  {
+    badge:'Bank Reconciliation', badgeClass:'badge-books',
+    title:'6-Month Bank Reconciliation Cleanup — Agent Commission & Credit Card Accounts',
+    client:'Solo Agent · Charlotte, North Carolina',
+    metrics:[{v:'6',l:'Months Cleared'},{v:'3',l:'Accounts Fixed'},{v:'$4.2K',l:'Errors Found'}],
+    tags:['Bank Accounts','Credit Cards','Payment Platforms'],
+    images:[]
+  },
+  {
+    badge:'Financial Reporting', badgeClass:'badge-report',
+    title:'Year-End Agent Financial Package Delivered to CPA — Commission Income Tax Ready',
+    client:'Solo Agent · Seattle, Washington',
+    metrics:[{v:'3',l:'Reports Delivered'},{v:'Jan 10',l:'Delivered By'},{v:'$9K',l:'CPA Fees Saved'}],
+    tags:['P&L Statement','Balance Sheet','Cash Flow'],
+    images:[]
+  },
+  {
+    badge:'AR/AP Tracking', badgeClass:'badge-books',
+    title:'Accounts Receivable & Payable System — Commission Advance Team',
+    client:'Real Estate Team · Atlanta, Georgia',
+    metrics:[{v:'$420K',l:'AR Tracked'},{v:'0',l:'Missed Payments'},{v:'8',l:'Agents Covered'}],
+    tags:['Pending Commissions','Vendor Bills','Invoice Tracking'],
+    images:[]
+  },
+  {
+    badge:'Budgeting & Reporting', badgeClass:'badge-report',
+    title:'Annual GCI Budget & Monthly Variance Reports — Top-Producing Agent',
+    client:'Top Producer · Las Vegas, Nevada',
+    metrics:[{v:'$340K',l:'Annual Budget'},{v:'12',l:'Monthly Reports'},{v:'94%',l:'Budget Accuracy'}],
+    tags:['QBO Budgets','Budget vs. Actual','Variance Analysis'],
+    images:[]
+  }
+];
+
+let lbCurrent = 0, lbIdx = 0;
+
+// Inject "Open Case Study" button into every project card
+document.querySelectorAll('.proj-card').forEach((card, i) => {
+  const wrap = document.createElement('div');
+  wrap.className = 'lb-btn-wrap';
+  wrap.innerHTML = `<button class="lb-open-btn" onclick="lbOpen(${i})"><i class="fas fa-folder-open"></i>&nbsp;Open Case Study</button>`;
+  card.appendChild(wrap);
+});
+
+function lbOpen(idx) {
+  lbIdx = idx; lbCurrent = 0;
+  const p = lbProjects[idx];
+  const badge = document.getElementById('lbBadge');
+  badge.textContent = p.badge;
+  badge.className = 'lb-badge ' + p.badgeClass;
+  document.getElementById('lbTitle').textContent = p.title;
+  document.getElementById('lbClientText').textContent = p.client;
+  document.getElementById('lbMetrics').innerHTML = p.metrics
+    .map(m => `<div class="lb-metric"><div class="lb-metric-val">${m.v}</div><div class="lb-metric-label">${m.l}</div></div>`)
+    .join('');
+  document.getElementById('lbTags').innerHTML = p.tags
+    .map(t => `<span class="proj-tag">${t}</span>`).join('');
+  lbRender();
+  document.getElementById('lbOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  document.getElementById('lbModal').scrollTop = 0;
+}
+
+function lbRender() {
+  const imgs = lbProjects[lbIdx].images;
+  const wrap = document.getElementById('lbImgWrap');
+  const nav  = document.getElementById('lbNav');
+  if (!imgs || imgs.length === 0) {
+    wrap.innerHTML = `<div class="lb-placeholder">
+      <i class="fas fa-images"></i>
+      <p>Screenshots coming soon.<br/>Upload your QBO screenshots to GitHub<br/>and add the paths to the <code>lbProjects</code> array.</p>
+    </div>`;
+    document.getElementById('lbCaption').textContent = '';
+    nav.style.display = 'none';
+  } else {
+    wrap.innerHTML = `<img src="${imgs[lbCurrent].src}" alt="${imgs[lbCurrent].caption||''}"/>`;
+    document.getElementById('lbCaption').textContent = imgs[lbCurrent].caption || '';
+    nav.style.display = 'flex';
+    document.getElementById('lbCounter').textContent = `${lbCurrent + 1} / ${imgs.length}`;
+    document.getElementById('lbPrev').disabled = lbCurrent === 0;
+    document.getElementById('lbNext').disabled = lbCurrent === imgs.length - 1;
+  }
+}
+
+function lbNav(dir) {
+  const len = lbProjects[lbIdx].images.length;
+  lbCurrent = Math.max(0, Math.min(len - 1, lbCurrent + dir));
+  lbRender();
+}
+
+function lbClose() {
+  document.getElementById('lbOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function lbClickOverlay(e) {
+  if (e.target === document.getElementById('lbOverlay')) lbClose();
+}
+
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('lbOverlay').classList.contains('open')) return;
+  if (e.key === 'Escape') lbClose();
+  if (e.key === 'ArrowLeft')  lbNav(-1);
+  if (e.key === 'ArrowRight') lbNav(1);
+});
+</script>
+</body>
+</html>
